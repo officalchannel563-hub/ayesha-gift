@@ -14,4 +14,4 @@ const open=()=>{document.getElementById('letter').style.display='block';document
 document.getElementById('forgive').onclick=()=>{document.getElementById('meter').style.display='block';document.getElementById('response').style.display='block';document.getElementById('response').textContent='Thank you for hearing me. I will keep showing you through my actions. ❤️';document.getElementById('fill').style.width='100%';let n=0;const t=setInterval(()=>{n=Math.min(100,n+5);document.getElementById('pct').textContent=n+'%';if(n>=100)clearInterval(t)},55)};
 document.getElementById('time').onclick=()=>{let r=document.getElementById('response');r.textContent='I understand. Take all the time you need. I will respect your space. 🌷';r.style.display='block'};
 for(let i=0;i<22;i++){let h=document.createElement('span');h.className='heart';h.textContent=Math.random()>.5?'♡':'♥';h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*20)+'px';h.style.animationDuration=(9+Math.random()*12)+'s';h.style.animationDelay=(-Math.random()*18)+'s';document.body.appendChild(h)}
-</script></body></html>
+</script></body></html> 
